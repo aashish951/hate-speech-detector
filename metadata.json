@@ -1,0 +1,30 @@
+{
+  "project_name": "hate-speech-detector",
+  "repo_url": "https://github.com/aashish951/hate-speech-detector",
+  "description": "Flask web app that classifies text as hate speech, offensive language, or neither, using a CountVectorizer + Decision Tree pipeline trained on labeled tweets (87.5% test accuracy).",
+  "owner": "aashish951",
+  "license": "MIT",
+  "domain": "machine-learning",
+  "tech_stack": {
+    "languages": ["Python", "HTML", "Bash"],
+    "frameworks": ["Flask", "scikit-learn"],
+    "tools": ["pandas", "NumPy", "NLTK", "Gunicorn", "Git"],
+    "cloud_services": ["Render", "AWS EC2"]
+  },
+  "project_type": "ML web application",
+  "ml_task": "text classification (3 classes)",
+  "model": "DecisionTreeClassifier with CountVectorizer features",
+  "complexity": "beginner-intermediate",
+  "loc": 209,
+  "files_count": 6,
+  "has_readme": true,
+  "has_tests": false,
+  "has_docs": true,
+  "original_work": true,
+  "contains_secrets": false,
+  "third_party_code": false,
+  "includes_third_party_dataset": true,
+  "dataset_note": "labeled_data.csv (labeled tweets) is a public third-party dataset, not authored by the owner",
+  "rights_granted": "non-exclusive training use only",
+  "ownership_retained": true
+}
